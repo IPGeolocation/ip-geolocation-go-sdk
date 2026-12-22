@@ -436,19 +436,19 @@ if err != nil {
 ## Frequently Asked Questions
 
 <details>
-<summary>Can I request XML and still get typed models?</summary>
+<summary>Can I Request XML and Still Get Typed Models?</summary>
 
 No. Typed methods only support JSON. Use `LookupIPGeolocationRaw` or `BulkLookupIPGeolocationRaw` for XML.
 </details>
 
 <details>
-<summary>Why are many response fields pointers?</summary>
+<summary>Why Are Many Response Fields Pointers?</summary>
 
 Pointers let the SDK preserve omitted fields instead of inventing zero values for data the API did not send.
 </details>
 
 <details>
-<summary>Does domain lookup work on the free plan?</summary>
+<summary>Does Domain Lookup Work on the Free Plan?</summary>
 
 No. Domain lookup is a paid-plan feature.
 </details>
